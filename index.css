@@ -1,37 +1,34 @@
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
 
 :root {
-  --font-family: "IBM Plex Mono", monospace;
-  --body-font-family: "EB Garamond", serif;
-  --line-height: 1.50rem;
+  --font-family: "Share Tech Mono", monospace;
+  --line-height: 1.20rem;
   --border-thickness: 2px;
-  --text-color: #C8D8DA;
-  --text-color-alt: #6F7E80;
-  --background-color: #0B0F14;
-  --background-color-alt: #0F1A1D;
-  --background-color-code: #0F1A1D;
-  --accent-color: #48D597;
+  --text-color: #000;
+  --text-color-alt: #666;
+  --background-color: #fff;
+  --background-color-alt: #eee;
+  --background-color-code: #eee;
 
-  --font-weight-normal: 400;
-  --font-weight-medium: 500;
-  --font-weight-bold: 700;
+  --font-weight-normal: 500;
+  --font-weight-medium: 600;
+  --font-weight-bold: 800;
 
   font-family: var(--font-family);
   font-optical-sizing: auto;
   font-weight: var(--font-weight-normal);
   font-style: normal;
   font-variant-numeric: tabular-nums lining-nums;
-  font-size: 17px;
+  font-size: 18px;
 }
 
-@media (prefers-color-scheme: light) {
+@media (prefers-color-scheme: dark) {
   :root {
-    --text-color: #080F11;
-    --text-color-alt: #4A5E62;
-    --background-color: #F5F8F8;
-    --background-color-alt: #E8EEEF;
-    --background-color-code: #DFE9EA;
-    --accent-color: #1B7A52;
+    --text-color: #fff;
+    --text-color-alt: #aaa;
+    --background-color: #000;
+    --background-color-alt: #111;
+    --background-color-code: #111;
   }
 }
 
@@ -79,7 +76,6 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--body-font-family);
   font-weight: var(--font-weight-bold);
   margin: calc(var(--line-height) * 2) 0 var(--line-height);
   line-height: var(--line-height);
@@ -121,7 +117,7 @@ a {
 }
 
 a:link, a:visited {
-  color: var(--accent-color);
+  color: var(--text-color);
 }
 
 nav a {
@@ -170,7 +166,6 @@ table {
 }
 
 th, td {
-  font-family: var(--body-font-family);
   border: 1px solid color-mix(in srgb, var(--text-color) 25%, transparent);
   padding:
     calc((var(--line-height) / 2))
@@ -182,9 +177,6 @@ th, td {
   text-align: left;
 }
 
-th code, td code {
-  font-family: var(--font-family);
-}
 table tbody tr:first-child > * {
   padding-top: calc((var(--line-height) / 2) - var(--border-thickness));
 }
@@ -208,11 +200,6 @@ th {
 }
 .header tr td:last-child {
   text-align: right;
-}
-
-p, li, blockquote, dt, dd, figcaption, details, summary, .post-card-title {
-  font-family: var(--body-font-family);
-  font-size: 1.0625rem;
 }
 
 p {
@@ -492,9 +479,9 @@ label input {
 /* BLOCKQUOTE / NOTE */
 
 blockquote {
-  border: 1px solid color-mix(in srgb, var(--accent-color) 40%, transparent);
+  border: 1px solid color-mix(in srgb, var(--text-color) 40%, transparent);
   border-radius: 4px;
-  background: color-mix(in srgb, var(--accent-color) 6%, var(--background-color));
+  background: var(--background-color-alt);
   padding: calc(var(--line-height) * 0.75) 1.5ch;
   margin: calc(var(--line-height) * 0.5) 0;
 }
@@ -502,10 +489,8 @@ blockquote {
 blockquote::before {
   content: "NOTE";
   display: block;
-  font-family: var(--font-family);
   font-weight: var(--font-weight-bold);
   font-size: 0.875rem;
-  color: var(--accent-color);
   margin-bottom: calc(var(--line-height) / 8);
 }
 
